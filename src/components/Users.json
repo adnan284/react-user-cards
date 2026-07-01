@@ -1,0 +1,32 @@
+[
+    {
+        "title": "Sir Talha Tariq",
+        "role": "Software Engineer",
+        "imgUrl": "./src/images/male/01.png",
+        "likeCount": 50.9
+    },
+    {
+        "title": "Adnan Ahmad",
+        "role": "FullStack Developer",
+        "imgUrl": "./src/images/White Coat Dressing.jpg",
+        "likeCount": 50.9
+    },
+    {
+        "title": "Sir Umair Faroqi",
+        "role": "Ai Engineer",
+        "imgUrl": "./src/images/Fashion Model for men 7.jpg",
+        "likeCount": 99.9
+    },
+    {
+        "title": "Bilal",
+        "role": "Mobile App Developer",
+        "imgUrl": "./src/images/Fanci Dressing.jpg",
+        "likeCount": 20.4
+    },
+    {
+        "title": "Muskan",
+        "role": "Maths Teacher",
+        "imgUrl": "./src/images/female/13.png",
+        "likeCount": 31
+    }
+]
